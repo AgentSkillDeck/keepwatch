@@ -7,7 +7,7 @@
   </picture>
 </p>
 
-[![ci](https://github.com/AgentSkillDeck/keepwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/AgentSkillDeck/keepwatch/actions/workflows/ci.yml)
+[![ci](https://github.com/AgentSkillDeck/keepwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/AgentSkillDeck/keepwatch/actions/workflows/ci.yml) [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/laxsociety)
 
 A native macOS menu-bar app that keeps your Mac awake for AI coding agents, even with the lid closed, and keeps watch on your mic and camera.
 
