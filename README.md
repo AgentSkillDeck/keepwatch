@@ -25,6 +25,8 @@ A native macOS menu-bar app that keeps your Mac awake for AI coding agents, even
 
 Built with Swift and SwiftUI for macOS 14 and later. It runs on Apple Silicon and Intel, is signed with a Developer ID, and is not sandboxed.
 
+Also from AgentSkillDeck: [Perch](https://agentskilldeck.github.io/perch/), a free 3D desktop pet for Mac, Windows and Linux.
+
 ## Install
 
 **The app:** download `Keepwatch-VERSION.dmg` from the [latest release](https://github.com/AgentSkillDeck/keepwatch/releases/latest) and drag Keepwatch to Applications. Its dashboard installs the `keepwatch` command (**Install the keepwatch command**).
